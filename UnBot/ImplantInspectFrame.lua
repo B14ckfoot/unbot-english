@@ -29,7 +29,7 @@ function UnBotCheckOffHand(dstFrame, targetName)
 						break;
 					end
 				end
-				--DisplayInfomation("Need up 副手 "..tostring(selectItem[5])..", LV "..tostring(UnitLevel(targetName)));
+				--DisplayInfomation("Need off-hand upgrade "..tostring(selectItem[5])..", level "..tostring(UnitLevel(targetName)));
 			end
 		end
 	end
@@ -90,7 +90,7 @@ function UnBotInitInspectFrame()
 		EquipInventoryFrame:SetPoint("CENTER", ipdf, "CENTER", -10, 0);
 		EquipInventoryFrame:Hide();
 	end
-	DisplayInfomation("嵌入模块到角色查看窗口完成。");
+	DisplayInfomation("UnBot controls added to the Inspect window.");
 end
 
 function UnBotInspectFrameCanOperator()
@@ -153,9 +153,9 @@ function UnBotInspectPaperDollFrame_OnShow(...)
 	dstFrame.waitReloadTime = 0.5;
 	if (dstFrame.ubHelpText == nil) then
 		dstFrame.ubHelpText = dstFrame:CreateFontString(dstFrame:GetName().."UnBotHelp","ARTWORK");
-		dstFrame.ubHelpText:SetFont([[Fonts\ZYHei.ttf]],12);
+		dstFrame.ubHelpText:SetFont([[Fonts\FRIZQT__.TTF]],12);
 		dstFrame.ubHelpText:SetTextColor(0,0.8,0.8,1);
-		dstFrame.ubHelpText:SetText("在装备槽中:鼠标左键点击更换装备,鼠标右键点击卸下装备");
+		dstFrame.ubHelpText:SetText("Equipment slots: left-click to replace; right-click to unequip");
 		dstFrame.ubHelpText:SetPoint("TOP",dstFrame,"TOP",15,-58);
 		dstFrame.ubHelpText:SetShadowColor(0,0,0);
 		dstFrame.ubHelpText:SetShadowOffset(1,-1);

@@ -1,18 +1,9 @@
-## UnBot for AzerothCore Module
+# UnBot for AzerothCore
 
-一个基于 UnBot 插件修改的机器人控制插件，作为 AzerothCore 机器人模组的配套插件，方便玩家控制机器人
+An in-game bot controller based on UnBot and adapted for the AzerothCore playerbots module.
 
-目前仅对中文客户端有较好支持。
+This version provides an English interface for Wrath of the Lich King 3.3.5 clients.
 
-安装方式：将 UnBot 和 YssBossLoot 放至 Interface/AddOns/ 目录下
+## Installation
 
-插件界面展示：
-
-![](docs/display.png)
-
-添加指定职业机器人：
-
-![](docs/addclass.png)
-
-
-
+Copy both `UnBot` and `YssBossLoot` into your `Interface/AddOns/` directory.

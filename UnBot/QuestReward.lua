@@ -34,9 +34,9 @@ function ShowQuestReward(name, items)
 	qrFrame.showTick = GetTime();
 	local qrLabel = _G[qrFrame:GetName().."TitleLabel"];
 	if (qrLabel ~= nil) then
-		qrLabel:SetText(name.." |cffcccc00完成任务选择奖励|r");
+		qrLabel:SetText(name.." |cffcccc00Choose a quest reward|r");
 	else
-		DisplayInfomation("完成任务奖励面板Label "..qrFrame:GetName().."TitleLabel 未找到，设置玩家名失败 "..name);
+		DisplayInfomation("Could not find "..qrFrame:GetName().."TitleLabel; unable to display the player name "..name..".");
 	end
 	local qrBar = _G[qrFrame:GetName().."TickBar"];
 	if (qrBar ~= nil) then
@@ -84,7 +84,7 @@ function UnBotShowQuestRewardTips(self, item)
 		else
 			GameTooltip:AddLine(item[5],1,0,0,1);
 			GameTooltip:AddLine(" ",1,1,1,1);
-			GameTooltip:AddLine("该道具没有在你的客户端出现过，需要等待片刻查询服务器后再次将鼠标移动到这个道具上。",1,0,0,1);
+			GameTooltip:AddLine("This item is not cached by your client. Wait for the server query, then hover over it again.",1,0,0,1);
 		end
 	else
 		GameTooltip:SetHyperlink("item:"..tostring(item[1])..":0:0:0:0:0:0:0");
@@ -92,7 +92,7 @@ function UnBotShowQuestRewardTips(self, item)
 
 	if (self.item[2] == false) then
 		GameTooltip:AddLine(" ",1,1,1,1);
-		GameTooltip:AddLine("鼠标左键单击：让 "..item[3].." 选择这个任务奖励",1,0,0,1);
+		GameTooltip:AddLine("Left-click: Have "..item[3].." choose this quest reward.",1,0,0,1);
 	end
 	GameTooltip:Show();
 end
